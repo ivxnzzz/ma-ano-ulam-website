@@ -37,7 +37,7 @@ export default function Recipes() {
   return (
     <div className="pt-[clamp(20px,4vw,56px)] pb-24">
       <h1 className="sr-only">All dishes</h1>
-      <input type="search" aria-label="Search dishes and ingredients" placeholder="Search a dish or ingredient" ref={box} defaultValue={query}
+      <input id="search" type="search" aria-label="Search dishes and ingredients" placeholder="Search a dish or ingredient" ref={box} defaultValue={query}
         onChange={event => set('q', event.target.value)}
         className="search block w-full pb-4 text-[clamp(25px,6.2vw,92px)] leading-[1.15] font-medium tracking-[-.035em]" />
       <div className="search-line flex flex-wrap justify-between gap-x-10 gap-y-1 py-3.5">

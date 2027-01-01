@@ -4,7 +4,7 @@ interface AskProps {
   className?: string
 }
 
-/** The heading every page shares: a question in grey, the answer in black. */
+/** The handwritten question and its answer. */
 export default function Ask({ question, answer, className = 'text-[clamp(42px,9vw,136px)]' }: AskProps) {
   return (
     <h1 className={`big text-balance ${className}`}>

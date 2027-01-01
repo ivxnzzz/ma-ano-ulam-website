@@ -15,7 +15,7 @@ export default function IngredientList({ ingredients }: { ingredients: string[] 
 
   return (
     <section>
-      <div className="mb-3.5 flex min-h-[52px] items-center justify-between gap-4">
+      <div className="mb-3.5 flex min-h-[52px] flex-wrap items-center justify-between gap-x-2">
         <h2 className="label">Ingredients</h2>
         <div role="group" aria-label="How much to cook" className="no-print flex">
           {BATCHES.map(([value, label]) => (

@@ -3,16 +3,18 @@ import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router'
 import Nav from './components/Nav'
 
 export default function App() {
-  const { pathname } = useLocation()
+  const { pathname, hash, key } = useLocation()
   const main = useRef<HTMLElement>(null)
-  const first = useRef(pathname)
+  const previousPath = useRef(pathname)
 
   // After a page change, keyboard and screen reader users start at the new page.
   useEffect(() => {
-    if (first.current === pathname) return
-    first.current = ''
-    main.current?.focus({ preventScroll: true })
-  }, [pathname])
+    const changed = previousPath.current !== pathname
+    previousPath.current = pathname
+    if (hash === '#search' && pathname === '/recipes') {
+      document.getElementById('search')?.focus({ preventScroll: true })
+    } else if (changed) main.current?.focus({ preventScroll: true })
+  }, [pathname, hash, key])
 
   return (
     <>

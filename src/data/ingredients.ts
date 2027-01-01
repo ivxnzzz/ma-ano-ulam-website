@@ -6,6 +6,12 @@ export interface Ingredient {
   words: string[]
 }
 
+// The two rows of the ingredient sheet, left to right.
+export const illustrated = [
+  'eggplant', 'beef', 'pork', 'chicken',
+  'tomato', 'egg', 'coconut-milk', 'string-beans',
+]
+
 const item = (name: string, tagalog?: string, ...words: string[]): Ingredient =>
   ({ slug: name.toLowerCase().replace(/[^a-z]+/g, '-'), name, tagalog, words: [name.toLowerCase(), ...words] })
 

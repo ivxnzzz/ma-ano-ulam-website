@@ -7,7 +7,7 @@ interface MethodProps {
   onStep: (step: number) => void
 }
 
-/** Every step at once: the current one in black, the rest in grey. */
+/** Emphasize the current step while keeping the full method visible. */
 export default function Method({ steps, current, onStep }: MethodProps) {
   const list = useRef<HTMLOListElement>(null)
   const done = current === steps.length
@@ -20,7 +20,7 @@ export default function Method({ steps, current, onStep }: MethodProps) {
 
   return (
     <>
-      <div className="sticky top-0 z-1 -mt-3 flex items-center gap-4 bg-white pt-3 pb-3.5 print:static">
+      <div className="sticky top-0 z-1 -mt-3 flex flex-wrap items-center gap-x-3 bg-paper pt-3 pb-3.5 print:static print:bg-white">
         <h2 className="label mr-auto">Method</h2>
         <p role="status" className="no-print text-grey">{done ? 'Kain na!' : `Step ${current + 1} of ${steps.length}`}</p>
         <button type="button" className="btn btn-dark no-print px-5!" onClick={next}>{done ? 'Start again' : current === steps.length - 1 ? 'Finish' : 'Next step'}</button>
