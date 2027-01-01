@@ -1,0 +1,41 @@
+{{recipesummary
+| Category = Filipino recipes
+| Difficulty = 3
+| Image = [[File:Pakbetjf9853.JPG|300px]]
+}}
+{{recipe}} | [[Cookbook:Cuisine of the Philippines|Cuisine of the Philippines]]
+
+==Ingredients==
+*2 [[Cookbook:Tablespoon|tablespoons]] (30 [[Cookbook:Milliliter|ml]]) [[Cookbook:Vegetable oil|vegetable oil]]
+*2 medium [[Cookbook:Garlic|garlic]] cloves, [[Cookbook:Mince|minced]]
+*1 small (4 [[Cookbook:Ounce|ounces]] / 115 [[Cookbook:Gram|g]]) yellow [[Cookbook:Onion|onion]], finely [[Cookbook:Chopping|chopped]]
+*2 plum [[Cookbook:Tomato|tomatoes]] (about 8 ounces / 225 g), cored and chopped
+*2 ounces (¼ [[Cookbook:Cup|cup]] / 60 g) [[Cookbook:Bagoong Alamang|bagoong alamang]]
+*1 pinch of [[Cookbook:Salt|salt]]
+*1 [[Cookbook:Each|ea]]. (about 8 ounces / 225 g) [[Cookbook:Bitter Melon|bitter melon]], halved lengthwise, seeded, and sliced ¼ inch thick
+*1 small (about 8 ounces / 225 g) [[Cookbook:Sweet Potato|sweet potato]], peeled, quartered, and cut into ¼-inch slices
+*8 ounces (225 g) [[Cookbook:Green Bean|string beans]], stem ends trimmed and beans cut into 2-inch lengths
+*1 medium (about 6 ounces / 170 g) [[Cookbook:Eggplant|eggplant]], halved lengthwise, and sliced ½ inch thick
+*8 ounces (225 g) [[Cookbook:Okra|okra]], caps trimmed, pods cut in half on the bias
+*Cooked white [[Cookbook:Rice|rice]], for serving
+
+==Procedure==
+#Heat a [[Cookbook:Skillet|skillet]] over medium heat.
+#Add the oil, then garlic to the pan. [[Cookbook:Sautéing|Sauté]] briefly until aromatic.
+#Add the onion, and cook until softened.
+#Add the tomato, bagoong alamang, and salt; [[Cookbook:Simmering|simmer]] for 5 minutes.
+#Add the bitter melon and sweet potato. Cover and cook until almost, but not quite, tender.
+#Add the string beans, eggplant, and okra. Cover and cook for a few minutes until all the vegetables are tender.
+#Serve the vegetables with rice.
+
+[[Category:Filipino recipes]]
+[[Category:Recipes using garlic]]
+[[Category:Recipes using onion]]
+[[Category:Recipes using tomato]]
+[[Category:Recipes using bagoong alamang]]
+[[Category:Recipes using bitter melon]]
+[[Category:Recipes using sweet potato]]
+[[Category:Recipes using green bean]]
+[[Category:Recipes using eggplant]]
+[[Category:Recipes using okra]]
+[[Category:Recipes using vegetable oil]]

@@ -1,0 +1,57 @@
+{
+  "slug": "calamansi-juice",
+  "name": "Calamansi Juice",
+  "otherNames": [
+    "Filipino lemonade"
+  ],
+  "cuisine": "Filipino",
+  "category": "Drink",
+  "main": "Sweet",
+  "summary": "The Filipino version of lemonade. Calamansi is a small citrus fruit grown mainly in the Philippines, also known as calamondin or Philippine lime.",
+  "ingredients": [
+    "3 or 4 calamansi",
+    "1 glass cold water",
+    "½ tablespoon granulated sugar",
+    "Ice cubes (optional)"
+  ],
+  "steps": [
+    "Halve the calamansi with a sharp knife.",
+    "Use your hands to squeeze the juice from the calamansi.",
+    "Combine the juice with the cold water in a glass.",
+    "Stir in sugar until dissolved.",
+    "Add ice cubes."
+  ],
+  "image": {
+    "src": "/recipes/calamansi-juice.jpg",
+    "alt": "A glass cup of calamansi juice",
+    "credit": "Obsidian Soul",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calamansi_juice_(Filipino_lemonade).jpg"
+  },
+  "sources": [
+    {
+      "title": "Calamansi Juice Drink",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Calamansi_Juice_Drink",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Calamansi",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Calamansi",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "difficulty": "Medium",
+  "tips": [
+    "This drink can also be served hot.",
+    "It is a good source of Vitamin C."
+  ]
+}

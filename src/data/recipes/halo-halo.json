@@ -1,0 +1,58 @@
+{
+  "slug": "halo-halo",
+  "name": "Halo-Halo",
+  "otherNames": [
+    "Haluhalo"
+  ],
+  "cuisine": "Filipino",
+  "category": "Dessert",
+  "main": "Sweet",
+  "summary": "A cold dessert of crushed ice and evaporated milk over layers of sweet beans, jellies, fruit, ube jam and flan. The name means \"mix-mix\".",
+  "ingredients": [
+    "1½ cup shaved ice",
+    "½ cup chickpeas in syrup",
+    "½ cup red mung beans in syrup",
+    "⅓ cup nata de coco (coconut gel in syrup)",
+    "¼ cup kaong in syrup",
+    "1 tbsp ube jam (sweet purple yam paste)",
+    "2 scoops ube ice cream",
+    "2 cubes (2-inch) leche flan",
+    "½ cup evaporated milk",
+    "Pinipig (toasted flattened rice), for serving (optional)"
+  ],
+  "steps": [
+    "Cover the bottoms of two serving bowls or glasses with a layer of shaved ice.",
+    "Top the ice with the chickpeas, mung beans, nata de coco, kaong, and ube jam.",
+    "Top with ube ice cream and leche flan, then pour the evaporated milk over everything.",
+    "Sprinkle with pinipig, if using."
+  ],
+  "image": {
+    "src": "/recipes/halo-halo.jpg",
+    "alt": "Halo-halo topped with ube ice cream",
+    "credit": "Herbertkikoy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg"
+  },
+  "sources": [
+    {
+      "title": "Halo-Halo (Filipino Layered Dessert)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Halo-Halo_(Filipino_Layered_Dessert)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Halo-halo",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Halo-halo",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "difficulty": "Easy"
+}

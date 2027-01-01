@@ -1,0 +1,70 @@
+{
+  "slug": "beef-asado",
+  "name": "Beef Asado",
+  "otherNames": [
+    "Asadong baka"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Beef",
+  "summary": "Filipino asado is braised, not grilled, even though the Spanish word asado means \"grilled\". The name covers two different dishes; this beef version is cooked in soy sauce and tomato.",
+  "ingredients": [
+    "1.5 kg beef",
+    "6 tablespoons soy sauce",
+    "1 tablespoon white wine vinegar",
+    "½ lemon, juiced",
+    "2 tablespoons crushed black pepper",
+    "4 bay leaves",
+    "2 tablespoons tomato sauce",
+    "3 cups water",
+    "1 beef stock cube",
+    "8 ounces tomato puree",
+    "½ cup olive oil",
+    "Potato and carrot, cut into chunks",
+    "1 onion, chopped",
+    "4 cloves garlic, chopped",
+    "3 tablespoons butter"
+  ],
+  "steps": [
+    "Mix the soy sauce, vinegar, lemon juice, black pepper, bay leaves and tomato sauce. Coat the beef in it and marinate for at least 30 minutes.",
+    "Put the beef and its marinade in a pot, add the water and bring to a boil.",
+    "Add the stock cube, cover, and cook on low heat for 40 minutes.",
+    "Turn the beef, stir in the tomato puree, and keep cooking until the meat is tender. Lift it out and save the sauce.",
+    "Heat the oil in a wide pan. Brown the potato and carrot on all sides, then set them aside.",
+    "Leave about 3 tablespoons of oil in the pan and cook the onion and garlic until soft.",
+    "Pour in the saved sauce and bring to a boil. Return the beef and cook for 2 minutes.",
+    "Stir in the butter and simmer until the sauce is reduced by half. Serve with the potato and carrot."
+  ],
+  "image": {
+    "src": "/recipes/beef-asado.jpg",
+    "alt": "A pot of Philippine asado in tomato sauce",
+    "credit": "Judgefloro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:7520Santa_Rita_Pampanga_Duman_Festival_31.jpg"
+  },
+  "sources": [
+    {
+      "title": "Beef Asado",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53071",
+      "use": "ingredients",
+      "changes": "Ingredients tidied, potato and carrot added because the method uses them. Steps written for this site."
+    },
+    {
+      "title": "Beef Asado",
+      "site": "panlasangpinoy.com",
+      "url": "https://panlasangpinoy.com/beef-asado/",
+      "use": "ingredients"
+    },
+    {
+      "title": "Philippine asado",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philippine_asado",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{{Recipe summary
+| Category = Recipes for dessert
+| Difficulty = 2
+| Image = [[Image:Halo-Halo.jpg|300px]]
+}}
+{{recipe}} | [[Cookbook:Cuisine of the Philippines|Cuisine of the Philippines]]
+
+'''Halo-halo''' ("mix-mix") is a Filipino [[Cookbook:Dessert|dessert]] usually made with shaved ice, ice cream, and a variety of add-ins such as sweetened fruits and jellies.<ref>{{Cite web |title=How to Make Halo-Halo (Filipino Shaved Ice Dessert) |url=https://www.seriouseats.com/halo-halo-5195652 |access-date=2024-01-20 |website=Serious Eats |language=en}}</ref>
+
+==Ingredients==
+*1½ [[Cookbook:Cup|cup]] shaved ice
+*½ cup [[Cookbook:Chickpea|chickpeas]] in syrup
+*½ cup [[Cookbook:Azuki Bean|red mung beans]] in syrup
+*⅓ cup [[Cookbook:Nata de Coco|nata de coco]] (coconut gel in syrup)
+*¼ cup [[Cookbook:Kaong|kaong]] in syrup
+*1 [[Cookbook:Tablespoon|tbsp]] [[Cookbook:Ube|ube]] jam (sweet purple yam paste)
+*2 scoops ube [[Cookbook:Ice Cream|ice cream]]
+*2 [[Cookbook:Each|ea.]] 2 inch cubes leche flan
+*½ cup [[Cookbook:Condensed milk|evaporated milk]]
+*''Pinipig'' (toasted flattened rice), for serving (optional)
+
+==Procedure==
+#Cover the bottoms of two serving bowls or glasses with a layer of shaved ice.
+#Top the ice with the chickpeas, mung beans, nata de coco, kaong, and ube jam.
+#Top with ube ice cream and leche flan, then pour the evaporated milk over everything.
+#Sprinkle with pinipig, if using.
+
+== References ==
+[[Category:Filipino recipes]]
+[[Category:Recipes for dessert]]
+[[Category:Recipes using ice cream]]
+[[Category:Recipes using kaong]]
+[[Category:Recipes using ube]]
+[[Category:Recipes using chickpea]]
+[[Category:Recipes using azuki bean]]
+[[Category:Recipes using nata de coco]]
+[[Category:Recipes using evaporated milk]]
+[[Category:Recipes using mung bean]]

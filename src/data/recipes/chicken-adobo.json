@@ -1,0 +1,56 @@
+{
+  "slug": "chicken-adobo",
+  "name": "Chicken Adobo",
+  "otherNames": [
+    "Adobong manok"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Chicken",
+  "summary": "Often considered the unofficial national dish of the Philippines. Adobo is both a dish and a way of cooking: meat, seafood or vegetables simmered in vinegar, soy sauce or salt, and garlic.",
+  "ingredients": [
+    "6–8 chicken pieces, preferably legs and wings",
+    "⅓ cup (80 ml) vinegar made from coconut juice (as a variant, try balsamic vinegar)",
+    "¼ cup (60 ml) soy sauce",
+    "4 cloves of garlic, crushed",
+    "1–2 bay leaves",
+    "½ tsp (2.5 ml) freshly cracked (not ground) black peppercorns"
+  ],
+  "steps": [
+    "Put chicken, garlic, peppercorn, soy sauce and vinegar in a pan and bring to a boil.",
+    "When chicken is cooked, put chicken pieces in a colander and drain. Put aside the pot with soy sauce and vinegar.",
+    "When chicken pieces are no longer draining, fry them in hot oil at medium heat. Have a cover ready for splatters.",
+    "Sear the chicken, browning on all sides.",
+    "Put chicken pieces back in the pot with soy sauce and vinegar and bring to simmer. Add 1–2 pieces of bay leaf.",
+    "Cook until the sauce has largely evaporated; some take this to an extreme and cook until the sauce has thickened and adhered to the chicken, which begins to make a popping noise due to the high, direct heat.",
+    "Serve over hot steamed rice. May be eaten with tomato slices in fish sauce, tapsilog, soy sauce, vinegar, hotdog, etc."
+  ],
+  "image": {
+    "src": "/recipes/chicken-adobo.jpg",
+    "alt": "Glazed chicken adobo in its sauce",
+    "credit": "Witchy2006 at English Wikipedia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Adobo.jpg"
+  },
+  "sources": [
+    {
+      "title": "Adobo Chicken (Philippine)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Adobo_Chicken_(Philippine)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Adobo (Filipino dish)",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adobo_(Filipino_dish)",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "difficulty": "Medium"
+}

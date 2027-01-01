@@ -1,0 +1,69 @@
+{
+  "slug": "sinigang",
+  "name": "Sinigang",
+  "otherNames": [
+    "Sinigang na baboy",
+    "Sour soup"
+  ],
+  "cuisine": "Filipino",
+  "category": "Soup",
+  "main": "Pork",
+  "summary": "Sinigang, sometimes anglicized as sour broth, is a Filipino soup or stew characterized by its sour and savory taste. It is most often associated with tamarind (Filipino: sampalok), although it can use other sour fruits and leaves as the souring agent such as unripe mangoes or rice vinegar.",
+  "ingredients": [
+    "Sampaloc (tamarind) fruits or ready-to-use tamarind paste",
+    "1 onion, chopped",
+    "4–6 tomatoes, quartered",
+    "½–1 kg pork belly, cubed",
+    "250 g taro root, diced or sliced into chunks",
+    "3–4 daikon radish (labanos), sliced",
+    "200 g string beans, cut in 1-inch pieces",
+    "1–3 onions, quartered",
+    "250 g kangkung (water spinach) leaves or other leafy yet crunchy vegetable",
+    "5 Tbsp fish sauce",
+    "Salt",
+    "Pepper",
+    "MSG (optional)",
+    "3 green chiles (e.g. serrano or any other fragrant and mild variety)"
+  ],
+  "steps": [
+    "If using whole tamarind, boil it in water until the shells crack, then work the flesh away from the seeds and strain, reserving all the liquid for the soup. Skip this process if using packed tamarind base.",
+    "Sauté the chopped onions in another large pot.",
+    "Add the tomato and pork to the onions, and sauté until the pork is no longer pink.",
+    "Add enough water or boiled tamarind stock to cover the contents of the pot. Boil until tender.",
+    "Add taro root, and simmer until soft and tender. The soup should thicken at this point.",
+    "Add the radish, and simmer until tender-crunchy.",
+    "Add the string beans, quartered onions, and water spinach. Simmer for another 2–3 minutes.",
+    "Check to make sure all ingredients were cooked enough, then add the tamarind pack if using.",
+    "Add fish sauce, salt, pepper, and MSG to taste. Top with green chillies.",
+    "Serve hot."
+  ],
+  "image": {
+    "src": "/recipes/sinigang.jpg",
+    "alt": "Pork sinigang with vegetables in a glass bowl",
+    "credit": "Joy D. Ganaden",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinigang_na_Baboy_DSCF4234.jpg"
+  },
+  "sources": [
+    {
+      "title": "Sinigang (Philippine Sour Soup)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Sinigang_(Philippine_Sour_Soup)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted. Horseradish corrected to daikon radish; small wording fixes."
+    },
+    {
+      "title": "Sinigang",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sinigang",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Medium"
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/((?!api/|assets/|recipes/.*\\.jpg).*)", "destination": "/index.html" }],
+  "functions": { "api/instructions.ts": { "includeFiles": "src/data/recipes/**", "maxDuration": 30 } }
+}

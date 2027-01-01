@@ -1,0 +1,57 @@
+{
+  "slug": "maja-blanca",
+  "name": "Maja Blanca",
+  "otherNames": [
+    "Coconut pudding"
+  ],
+  "cuisine": "Filipino",
+  "category": "Dessert",
+  "main": "Sweet",
+  "summary": "Maja blanca is a Filipino dessert with a gelatin-like consistency made primarily from coconut milk. Also known as coconut pudding, it is usually served during fiestas and during the holidays, especially Christmas.",
+  "ingredients": [
+    "2 cups cornstarch",
+    "4 cups coconut milk",
+    "1 can (14 oz) sweetened condensed milk",
+    "1 can (13.5 oz) coconut cream",
+    "¾ cup white granulated sugar",
+    "1 cup corn kernels (optional)",
+    "¼ cup toasted coconut flakes (optional)"
+  ],
+  "steps": [
+    "In a bowl, dissolve cornstarch in 1 cup of coconut milk. Set aside.",
+    "In a pot, combine the remaining coconut milk, condensed milk, coconut cream, and sugar. Bring to a gentle boil over medium heat.",
+    "Gradually pour the cornstarch mixture into the pot while continuously stirring. Lower the heat and continue stirring until the mixture thickens, about 10–15 minutes.",
+    "If desired, add corn kernels into the mixture and stir for an additional 2–3 minutes.",
+    "Pour the mixture into a greased baking dish or other mold. Let it cool and set for at least an hour in the refrigerator.",
+    "Once set, slice the pudding into squares and sprinkle toasted coconut flakes on top before serving."
+  ],
+  "image": {
+    "src": "/recipes/maja-blanca.jpg",
+    "alt": "A slice of maja blanca with toasted coconut",
+    "credit": "kawalingpinoy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majablanca.jpg"
+  },
+  "sources": [
+    {
+      "title": "Maja Blanca (Coconut Milk Pudding)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Maja_Blanca_(Coconut_Milk_Pudding)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Maja blanca",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Maja_blanca",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Easy"
+}

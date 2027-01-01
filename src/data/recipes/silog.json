@@ -1,0 +1,54 @@
+{
+  "slug": "silog",
+  "name": "Silog",
+  "otherNames": [
+    "Sinangag at itlog",
+    "Tapsilog"
+  ],
+  "cuisine": "Filipino",
+  "category": "Breakfast",
+  "main": "Other",
+  "summary": "Silog is a class of Filipino breakfast dishes containing sinangag (garlic fried rice) and itlog (\"egg\"; in context, fried egg \"sunny side up\"). They are served with various accompanying savory dishes (ulam), usually fried meat dishes such as tapa, longganisa or ham.",
+  "ingredients": [
+    "1 serving of fried rice",
+    "1 fried chicken egg (sunny side-up or beaten)",
+    "2 hot dogs (optional add-on)",
+    "1 can of corned beef (optional add-on)",
+    "1 longganisa sausage (optional add-on)",
+    "Sliced cucumber and tomato (optional add-on)"
+  ],
+  "steps": [
+    "Place the fried rice and the egg on your plate.",
+    "Arrange your desired add-ons around the rice.",
+    "Serve with any desired condiments, such as spicy vinegar."
+  ],
+  "image": {
+    "src": "/recipes/silog.jpg",
+    "alt": "Tapsilog: beef tapa, garlic rice and a fried egg",
+    "credit": "Halil S. Mucaram",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tapsilog_in_saudi_arabia.jpg"
+  },
+  "sources": [
+    {
+      "title": "Silog",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Silog",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted. Add-ons marked as optional."
+    },
+    {
+      "title": "Silog",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silog",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Medium"
+}

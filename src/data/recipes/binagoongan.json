@@ -1,0 +1,59 @@
+{
+  "slug": "binagoongan",
+  "name": "Binagoongan",
+  "otherNames": [
+    "Binagoongang baboy"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Pork",
+  "summary": "Binagoongan is a Filipino cooking process consisting of vegetables (most notably water spinach) or meat (usually pork, but can also be chicken or beef) sautéed or braised in bagoong alamang (shrimp paste), garlic, black peppercorns, and bay leaves.",
+  "ingredients": [
+    "1 lb pork, cut into pieces",
+    "½ lb of baby shrimp",
+    "½ cup of bitter melon",
+    "¼ cup oil",
+    "½ head garlic, crushed",
+    "1 onion, sliced thinly",
+    "1 large tomato, sliced",
+    "½ cup bagoong alamang",
+    "½ cup vinegar",
+    "2 cups water"
+  ],
+  "steps": [
+    "Fry pork pieces in hot oil.",
+    "Sauté garlic, onions and tomatoes after pork has browned.",
+    "Add shrimp.",
+    "Add the rest of the ingredients and let simmer until pork is tender. If desired, let water reduce.",
+    "Serve with rice."
+  ],
+  "image": {
+    "src": "/recipes/binagoongan.jpg",
+    "alt": "Pork binagoongan with eggplant and green chili",
+    "credit": "Judgefloro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:4336Cuisine_and_foods_of_Baliuag,_Bulacan_08.jpg"
+  },
+  "sources": [
+    {
+      "title": "Binagoongan (Sautéed Pork with Shrimp Paste)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Binagoongan_(Saut%C3%A9ed_Pork_with_Shrimp_Paste)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Binagoongan",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Binagoongan",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Easy"
+}

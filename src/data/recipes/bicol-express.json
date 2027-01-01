@@ -1,0 +1,60 @@
+{
+  "slug": "bicol-express",
+  "name": "Bicol Express",
+  "otherNames": [
+    "Sinilihan"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Pork",
+  "summary": "Bicol Express is a pork stew of coconut milk, chili and shrimp paste, known in Bikol as sinilihan, \"spiced with chili\". It was popularized in Malate, Manila, and is made in the traditional Bicolano style.",
+  "ingredients": [
+    "1 spoon cooking oil",
+    "1 onion, chopped",
+    "1 head garlic, minced",
+    "1 kg pork belly",
+    "½ kg bagoong alamang (shrimp paste)",
+    "15 pieces siling labuyo (bird's eye chili)",
+    "2 spoons sugar",
+    "1 teaspoon black pepper",
+    "Monosodium glutamate (optional)",
+    "1 can (400 ml) coconut milk"
+  ],
+  "steps": [
+    "Heat a frying pan over medium heat, then add the cooking oil.",
+    "When the oil is hot, add the onion and garlic. Sauté until fragrant and aromatic.",
+    "Add the shrimp paste, siling labuyo and the pork belly. Stir fry the mixture until the pork is browned on all sides.",
+    "Add the sugar, pepper, and monosodium glutamate if using.",
+    "Stir in the coconut milk, and simmer until the meat is cooked through.",
+    "Serve with cooked rice."
+  ],
+  "image": {
+    "src": "/recipes/bicol-express.jpg",
+    "alt": "Bicol Express with pork and green chilies in coconut milk",
+    "credit": "Raymund Macaalay",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicol_Express.jpg"
+  },
+  "sources": [
+    {
+      "title": "Bicol Express",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Bicol_Express",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Bicol express",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bicol_express",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "difficulty": "Easy"
+}
