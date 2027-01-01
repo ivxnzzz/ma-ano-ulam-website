@@ -1,18 +1,14 @@
 import { Link, NavLink } from 'react-router'
 
-const LINKS = [['/recipes', 'Recipes'], ['/ingredients', 'Ingredients'], ['/about', 'About']]
+const LINKS = [['/recipes', 'Dishes'], ['/ingredients', 'Ingredients'], ['/about', 'About']]
 
-/** Takes its colour from the block it sits in. */
 export default function Nav() {
   return (
-    <header className="no-print flex flex-wrap items-center justify-between gap-x-6 gap-y-1 px-gutter py-5">
-      <Link to="/" className="font-display text-[27px] leading-none whitespace-nowrap">Ma, ano ulam?</Link>
-      <nav aria-label="Main" className="flex gap-5 font-bold">
+    <header className="wrap no-print flex flex-wrap items-center justify-between gap-x-3 py-[18px] text-[clamp(16px,1.2vw,17px)] font-medium">
+      <Link to="/" className="flex min-h-11 items-center whitespace-nowrap hover:text-leaf">Ma, ano ulam?</Link>
+      <nav aria-label="Main" className="flex gap-[clamp(14px,2vw,28px)]">
         {LINKS.map(([to, label]) => (
-          <NavLink key={to} to={to}
-            className={({ isActive }) => `flex min-h-11 items-center decoration-3 underline-offset-[7px] hover:underline ${isActive ? 'underline' : ''}`}>
-            {label}
-          </NavLink>
+          <NavLink key={to} to={to} className={({ isActive }) => `flex min-h-11 items-center hover:text-leaf ${isActive ? 'text-leaf' : ''}`}>{label}</NavLink>
         ))}
       </nav>
     </header>

@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router'
+import Nav from './components/Nav'
 
 export default function App() {
   const { pathname } = useLocation()
@@ -15,15 +16,18 @@ export default function App() {
 
   return (
     <>
-      <a href="#main" className="pill pill-dark no-print fixed left-4 top-4 z-10 -translate-y-24 focus:translate-y-0">Skip to content</a>
-      <main id="main" ref={main} tabIndex={-1}><Outlet /></main>
-      <footer className="no-print flex flex-wrap justify-between gap-x-8 gap-y-4 px-gutter py-8 font-semibold">
-        <p>Ma, Ano Ulam? Filipino recipes, always free.</p>
-        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
-          <Link className="link" to="/contribute">Add or fix a recipe</Link>
-          <Link className="link" to="/about#sources">Sources and licences</Link>
-        </nav>
-      </footer>
+      <a href="#main" className="btn btn-dark no-print fixed left-4 top-4 z-10 -translate-y-24 focus:translate-y-0">Skip to content</a>
+      <Nav />
+      <main id="main" ref={main} tabIndex={-1} className="wrap"><Outlet /></main>
+      <div className="wrap no-print">
+        <footer className="flex flex-wrap justify-between gap-x-7 gap-y-1 border-t border-line pt-5 pb-7 text-grey">
+          <p className="py-2">Filipino recipes, always free.</p>
+          <nav aria-label="Footer" className="flex flex-wrap gap-x-6">
+            <Link className="link flex min-h-11 items-center" to="/contribute">Add or fix a recipe</Link>
+            <Link className="link flex min-h-11 items-center" to="/about#sources">Sources and licences</Link>
+          </nav>
+        </footer>
+      </div>
       <ScrollRestoration />
     </>
   )

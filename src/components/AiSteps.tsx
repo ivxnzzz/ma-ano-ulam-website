@@ -21,19 +21,19 @@ export default function AiSteps({ slug }: { slug: string }) {
   }
 
   return (
-    <section className="no-print mt-8 border-t-2 border-ink pt-6" aria-live="polite">
+    <section className="no-print border-t border-line pt-6" aria-live="polite">
       {state.status === 'done' ? (
         <>
-          <h3 className="text-[26px]">AI-generated steps</h3>
-          <p className="mt-3 max-w-[68ch] font-semibold">Written by Google Gemini and not checked by anyone. Use your own judgment, especially for cooking times.</p>
-          <ol className="mt-4 grid max-w-[68ch] list-decimal gap-3 pl-6">{state.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
+          <h3 className="label">AI-generated steps</h3>
+          <p className="mt-2 max-w-[68ch] text-grey">Written by Google Gemini and not checked by anyone. Use your own judgment, especially for cooking times.</p>
+          <ol className="mt-4 grid max-w-[68ch] list-decimal gap-3 pl-6 text-[18px]">{state.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
         </>
       ) : (
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-          <button type="button" className="tab" disabled={state.status === 'loading'} onClick={ask}>
+          <button type="button" className="btn" disabled={state.status === 'loading'} onClick={ask}>
             {state.status === 'loading' ? 'Writing…' : 'Explain it another way with AI'}
           </button>
-          {state.status === 'error' && <p role="alert" className="font-semibold">{state.message}</p>}
+          {state.status === 'error' && <p role="alert">{state.message}</p>}
         </div>
       )}
     </section>

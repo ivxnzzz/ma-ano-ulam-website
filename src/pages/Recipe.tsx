@@ -1,15 +1,13 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { Link, useParams } from 'react-router'
 import AiSteps from '../components/AiSteps'
-import { DishGrid } from '../components/DishCard'
-import DishName from '../components/DishName'
+import CookMode from '../components/CookMode'
 import IngredientList from '../components/IngredientList'
-import Nav from '../components/Nav'
-import Plate from '../components/Plate'
-import SourceBox from '../components/SourceBox'
-import StepPlayer from '../components/StepPlayer'
+import Method from '../components/Method'
+import Photo from '../components/Photo'
+import SourceBox, { License } from '../components/SourceBox'
 import type { Recipe } from '../data/types'
-import { factsOf, findRecipe, ingredientsOf, relatedTo, toneOf } from '../lib/recipes'
+import { factsOf, findRecipe, ingredientsOf, relatedTo } from '../lib/recipes'
 import { useTitle } from '../lib/useTitle'
 import NotFound from './NotFound'
 
@@ -19,64 +17,77 @@ export default function RecipePage() {
   return recipe ? <RecipeView key={recipe.slug} recipe={recipe} /> : <NotFound />
 }
 
+/** Sizes the name so that it fills its column without breaking a word, or a name such as Kare-Kare. */
+function Title({ name }: { name: string }) {
+  const words = name.split(' ')
+  const style = { '--longest': Math.max(...words.map(word => word.length)), '--letters': name.length } as CSSProperties
+  return <h1 className="title big" style={style}>{words.map((word, i) => <span key={i}>{i > 0 && ' '}<span className="inline-block">{word}</span></span>)}</h1>
+}
+
 function RecipeView({ recipe }: { recipe: Recipe }) {
   useTitle(recipe.name)
+  const [step, setStep] = useState(0)
+  const { image } = recipe
   const related = relatedTo(recipe)
   return (
-    <>
-      <div className={`tone tone-${toneOf(recipe)}`}>
-        <Nav />
-        <section className="print-plain grid items-center gap-x-10 gap-y-7 px-gutter pt-2 md:grid-cols-[1.5fr_1fr]">
-          <div className="dish-name-box min-w-0 md:pb-12">
-            <h1><DishName name={recipe.name} /></h1>
-            {recipe.otherNames.length > 0 && <p className="mt-5 text-[19px] font-bold">Also called {recipe.otherNames.join(', ')}</p>}
-            <p className="mt-4 max-w-[60ch] text-[19px] font-medium">{recipe.summary}</p>
-            <p className="mt-4 text-[19px] font-bold">{factsOf(recipe).join(', ')}</p>
-            <div className="no-print mt-6 flex flex-wrap gap-3">
+    <div className="pt-[clamp(20px,4vw,56px)] pb-20">
+      <section className="print-plain grid gap-x-12 gap-y-9 desk:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+        <div className="title-box flex min-w-0 flex-col justify-between gap-8">
+          <div>
+            <Title name={recipe.name} />
+            {recipe.otherNames.length > 0 && <p className="mt-5 text-grey">Also called {recipe.otherNames.join(', ')}</p>}
+          </div>
+          <div>
+            <p className="max-w-[34em] text-[20px] text-pretty">{recipe.summary}</p>
+            <p className="mt-4 text-grey">{factsOf(recipe).join(', ')}</p>
+            <div className="no-print mt-7 flex flex-wrap gap-2.5">
+              <CookMode name={recipe.name} steps={recipe.steps} current={step} onStep={setStep} />
               <Share name={recipe.name} />
-              <button type="button" className="pill" onClick={() => window.print()}>Print</button>
+              <button type="button" className="btn" onClick={() => window.print()}>Print</button>
             </div>
           </div>
-          <div className="no-print -mb-[72px] flex justify-center">
-            <Plate recipe={recipe} eager className="w-full max-w-[min(480px,76vw)]" />
-          </div>
-        </section>
-      </div>
+        </div>
+        <figure className="no-print min-w-0">
+          <Photo recipe={recipe} eager className="aspect-3/2 w-full" />
+          {image && <figcaption className="mt-2.5 text-[14px] text-grey">Photo by <a className="link" href={image.sourceUrl}>{image.credit}</a>, <License name={image.license} url={image.licenseUrl} /></figcaption>}
+        </figure>
+      </section>
 
-      <div className="print-plain grid items-start gap-x-[72px] gap-y-14 px-gutter pt-[120px] pb-20 lg:grid-cols-[1fr_1.9fr]">
+      <div className="print-plain mt-[clamp(44px,5.5vw,80px)] grid gap-x-[clamp(48px,6vw,96px)] gap-y-14 border-t border-ink pt-6 desk:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
         <div>
           <IngredientList ingredients={recipe.ingredients} />
-          <section className="no-print mt-9">
-            <h3 className="text-[22px]">More dishes with</h3>
-            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+          <section className="no-print mt-4 border-t border-line pt-5">
+            <h3 className="text-grey">More dishes with</h3>
+            <ul className="mt-1 flex flex-wrap gap-x-4">
               {ingredientsOf(recipe).map(({ slug, name }) => (
-                <li key={slug}><Link className="link inline-flex min-h-9 items-center font-semibold" to={`/ingredients/${slug}`}>{name}</Link></li>
+                <li key={slug}><Link className="link inline-flex min-h-10 items-center" to={`/ingredients/${slug}`}>{name.toLowerCase()}</Link></li>
               ))}
             </ul>
           </section>
         </div>
         <section className="min-w-0">
-          <h2 className="mb-6 text-[52px] print:mt-8">Paraan</h2>
-          <StepPlayer steps={recipe.steps} />
+          <Method steps={recipe.steps} current={step} onStep={setStep} />
           {recipe.tips && (
-            <div className="mt-6">
-              <h3 className="text-[26px]">Tips</h3>
-              <ul className="mt-3 max-w-[68ch] list-disc pl-5">{recipe.tips.map(tip => <li key={tip}>{tip}</li>)}</ul>
+            <div className="border-t border-line py-6">
+              <h3 className="label">Tips</h3>
+              <ul className="mt-3 grid max-w-[68ch] list-disc gap-2 pl-5 text-[18px]">{recipe.tips.map(tip => <li key={tip}>{tip}</li>)}</ul>
             </div>
           )}
           <AiSteps slug={recipe.slug} />
         </section>
       </div>
 
-      <div className="print-plain px-gutter"><SourceBox recipe={recipe} /></div>
-
       {related.length > 0 && (
-        <section className="no-print px-gutter pt-20 pb-16">
-          <h2 className="mb-8 text-[clamp(40px,5vw,72px)]">Baka gusto mo rin</h2>
-          <DishGrid recipes={related} />
+        <section className="no-print mt-[clamp(64px,7vw,104px)] border-t border-line pt-6">
+          <h2 className="label mb-4">Cook next</h2>
+          <ul className="flex flex-wrap gap-x-[clamp(28px,4vw,64px)] gap-y-1.5">
+            {related.map(({ slug, name }) => <li key={slug}><Link to={`/recipes/${slug}`} className="big block text-[clamp(36px,4.4vw,64px)] leading-[1.15]! hover:text-leaf">{name}</Link></li>)}
+          </ul>
         </section>
       )}
-    </>
+
+      <div className="mt-[clamp(56px,6vw,88px)]"><SourceBox recipe={recipe} /></div>
+    </div>
   )
 }
 
@@ -95,5 +106,5 @@ function Share({ name }: { name: string }) {
     }
     setTimeout(() => setLabel('Share'), 2500)
   }
-  return <button type="button" className="pill" onClick={share}><span role="status">{label}</span></button>
+  return <button type="button" className="btn" onClick={share}><span role="status">{label}</span></button>
 }

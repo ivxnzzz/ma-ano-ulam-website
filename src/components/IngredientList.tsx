@@ -15,21 +15,20 @@ export default function IngredientList({ ingredients }: { ingredients: string[] 
 
   return (
     <section>
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 className="text-[52px]">Sangkap</h2>
-        <span className="no-print font-bold" role="status">{ticked.size} of {ingredients.length}</span>
+      <div className="mb-3.5 flex min-h-[52px] items-center justify-between gap-4">
+        <h2 className="label">Ingredients</h2>
+        <div role="group" aria-label="How much to cook" className="no-print flex">
+          {BATCHES.map(([value, label]) => (
+            <button key={value} type="button" className="word min-w-11 text-center" aria-pressed={batch === value} onClick={() => setBatch(value)}>{label}</button>
+          ))}
+        </div>
       </div>
-      <div role="group" aria-label="How much to cook" className="no-print mt-6 mb-3 flex gap-2">
-        {BATCHES.map(([value, label]) => (
-          <button key={value} type="button" className="tab flex-1 px-0!" aria-pressed={batch === value} onClick={() => setBatch(value)}>{label}</button>
-        ))}
-      </div>
-      {batch !== 1 && <p className="my-3 font-semibold">Amounts are for {batch < 1 ? 'half the recipe' : `${batch} times the recipe`}. Cooking times may change too.</p>}
+      {batch !== 1 && <p className="pb-3.5 text-[16px] text-grey">Amounts are for {batch < 1 ? 'half the recipe' : `${batch} times the recipe`}. Cooking times may change too.</p>}
       <ul>
         {ingredients.map((line, i) => (
-          <li key={i} className="border-b-2 border-ink print:border-0">
-            <label className={`flex min-h-[54px] cursor-pointer items-center gap-4 py-2.5 print:min-h-0 print:py-1 leading-snug font-semibold ${ticked.has(i) ? 'line-through' : ''}`}>
-              <input type="checkbox" checked={ticked.has(i)} onChange={() => toggle(i)} className="no-print size-[22px] flex-none accent-leaf" />
+          <li key={i} className="border-t border-line print:border-0">
+            <label className={`flex min-h-[52px] cursor-pointer gap-3.5 py-3 text-[18px] leading-[1.4] print:min-h-0 print:py-1 ${ticked.has(i) ? 'text-grey line-through print:no-underline' : ''}`}>
+              <input type="checkbox" checked={ticked.has(i)} onChange={() => toggle(i)} className="tick no-print" />
               {scaleIngredient(line, batch)}
             </label>
           </li>
