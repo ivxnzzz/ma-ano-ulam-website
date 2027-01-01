@@ -1,39 +1,65 @@
-Every Filipino kid has asked it. You walk in from school, drop your bag, and before you even say hello — "Ma, ano ulam?" It's not just a question about food. It's a question about home.
+# Ma, ano ulam?
 
-This site is a love letter to the Filipino kitchen — to the titas who cook by feel, the nanays who never measure, and the lolas whose recipes live only in memory. We're here to write those recipes down, one dish at a time.
+You walk in from school, drop your bag, and before you even say hello, you ask, *“Ma, ano ulam?”* What’s for dinner, Ma?
 
-Every recipe here is a classic. No fusion, no shortcuts, no substitutions that betray the original. Just honest Filipino cooking, explained clearly so anyone — whether you grew up eating it or you're discovering it for the first time — can make it at home.
+This collection of 30 Filipino recipes is a love letter to the titas who cook by feel, the nanays who never measure, and the lolas whose recipes live only in memory. Pick a dish, see what you need, and cook along one step at a time.
 
-🏠
-Home-style cooking
-Recipes as they're actually made in Filipino homes, not restaurants.
+![The homepage suggests Chicken Adobo, with buttons to cook it or try another dish and eight illustrated ingredients to choose from.](docs/homepage.jpg)
 
-📖
-Clear instructions
-Step-by-step guidance so you can cook with confidence, even the first time.
+## Find something to cook
 
-🇵🇭
-Authentically Filipino
-We keep the Tagalog names, the real ingredients, and the original flavors.
+- **Start with today’s dish.** Choose **Cook this** to open the recipe or **Something else** for another suggestion.
+- **Use what you have.** Pick an illustrated ingredient to narrow the suggestions. Select it again to clear the filter.
+- **Search in English or Tagalog.** Try `eggplant` or `talong`. Browse **Dishes** as a list or photo grid, filter by category, or share the search URL.
+- **Cook at your own pace.** Halve, double, or triple the ingredient amounts, check off what you’ve prepared, and choose **Start cooking** for one full-screen step at a time. You can also print or share the recipe.
 
-<img width="1920" height="3347" alt="ma-ano-ulam-mauve-vercel-app" src="https://github.com/user-attachments/assets/6010e059-145b-4eec-ac5b-e8edff1e0550" />
+## Run locally
 
-## Working on the site
+The site uses React, TypeScript, React Router, Tailwind CSS, and Vite. Recipes and photos live in this repository, so you can browse and cook without an API key.
 
-```
-npm install
-npm run dev            # start the site at http://localhost:5173
-npm test               # run the tests
-npm run check:recipes  # check every recipe file (add "-- --online" to test the source links)
-npm run build
+Use Node.js 22.12+ on the 22.x line or Node.js 24.x, with npm. From the repository root, run
+
+```sh
+npm ci
+npm run dev
 ```
 
-**Recipes** are files in `src/data/recipes`, one per dish. Edit them by hand. Photos are in `public/recipes`, and each one needs its credit and licence in the recipe file. The build stops if a recipe has no steps, source or photo credit.
+Open [localhost:5173](http://localhost:5173) or the URL Vite prints in your terminal.
 
-**Importing more recipes:** add the dish to `scripts/recipe-list.ts`, then run `npm run import -- --only=the-dish`. Files that already exist are never replaced unless you add `--force`.
+| Command | What it does |
+| --- | --- |
+| `npm test` | Run the Vitest suite once |
+| `npm run lint` | Check the code with ESLint |
+| `npm run check:recipes` | Validate recipes, sources, photo files, and credits |
+| `npm run check:recipes -- --online` | Also check recipe and photo source links |
+| `npm run build` | Validate recipes, run TypeScript checks, and build the site in `dist/` |
+| `npm run preview` | Serve the production build locally |
 
-**AI steps** need a Gemini key, stored in Vercel as `GEMINI_KEY`. Never give it a name that starts with `VITE_`, because those values are sent to every visitor. The button works only on Vercel, not with `npm run dev`.
+### Optional AI instructions
 
-## Licences
+**Explain it another way with AI** asks Gemini to rephrase a recipe’s steps. To enable it on Vercel, set the server-side environment variable `GEMINI_KEY`. Keep the key out of the repository and avoid the `VITE_` prefix, which exposes values to the browser.
 
-Recipe text adapted from Wikibooks and Wikipedia is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each photo has its own licence, listed in its recipe file and on the About page.
+The Vite development server doesn’t run the [Vercel function](api/instructions.ts). The original instructions and cooking mode work independently of Gemini.
+
+## Contribute a recipe
+
+[Suggest a dish or report a mistake](https://github.com/ivxnzzz/ma-ano-ulam-website/issues/new) with the dish name, ingredients, steps, and where the recipe came from. A family recipe in your own words is welcome.
+
+To make a change directly in the repository, follow these steps.
+
+1. Create or edit a JSON file in [`src/data/recipes/`](src/data/recipes/). Use [Chicken Adobo](src/data/recipes/chicken-adobo.json) as an example. The filename must match the recipe’s `slug` followed by `.json`.
+2. Include a summary, ingredients, steps, and source links. See the [recipe type](src/data/types.ts) for the available fields and categories.
+3. If you have a photo you took or one with a free licence, place it in [`public/recipes/`](public/recipes/) and include its path, alt text, credit, source URL, and licence details in the recipe. Otherwise, set `"image": null`.
+4. Run `npm run check:recipes` and `npm test` before opening a pull request.
+
+### Import a dish
+
+Add an entry to [`scripts/recipe-list.ts`](scripts/recipe-list.ts), then run `npm run import -- --only=your-dish-slug` with the new slug. The importer preserves existing files unless you pass `--force`, which can overwrite hand edits.
+
+Review the imported text and credits. TheMealDB supplies only ingredients, so write the cooking steps in your own words.
+
+## Sources and licences
+
+Recipe text adapted from Wikibooks and Wikipedia is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each photo has its own credit and licence in the recipe file and on the site’s **About** page.
+
+The [ingredient illustrations](src/assets/ingredients.webp) were AI-generated. The [generation notes](src/assets/ingredients.md) include the prompt and layout.
