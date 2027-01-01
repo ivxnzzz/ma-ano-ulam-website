@@ -1,0 +1,62 @@
+{
+  "slug": "lumpiang-shanghai",
+  "name": "Lumpiang Shanghai",
+  "otherNames": [
+    "Shanghai rolls"
+  ],
+  "cuisine": "Filipino",
+  "category": "Merienda",
+  "main": "Pork",
+  "summary": "Lumpiang Shanghai (also known as Filipino spring rolls, or simply lumpia or lumpiya) is a Filipino deep-fried appetizer consisting of a mixture of giniling (ground pork) with vegetables like carrots, chopped scallions or red onions and garlic, wrapped in a thin egg crêpe.",
+  "ingredients": [
+    "½ kg ground pork",
+    "1 medium-sized clove of garlic, minced",
+    "1 carrot, shredded",
+    "1 egg, beaten",
+    "Water",
+    "1 pack lumpia or spring roll wrappers",
+    "Vegetable oil",
+    "1 cup banana ketchup"
+  ],
+  "steps": [
+    "Combine the pork, garlic, and carrot in a mixing bowl.",
+    "Add the egg, and mix well to combine.",
+    "Lay one wrapper flat on your work surface. Place a small amount of the filling mixture on it, shaped like a log.",
+    "Fold two opposite sides of the wrapper over the filling to enclose the two ends of the filling. Then, use the rest of the of wrapper to roll everything up length-wise.",
+    "Moisten the edge of the wrapper and press it against the roll to seal and prevent it from unwrapping.",
+    "Repeat the filling and rolling steps with the remaining filling and wrappers.",
+    "Deep fry the rolls in the oil until golden brown all over and cooked through.",
+    "Serve with the banana ketchup."
+  ],
+  "image": {
+    "src": "/recipes/lumpiang-shanghai.jpg",
+    "alt": "Golden lumpiang Shanghai on a white plate",
+    "credit": "Judgefloro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:100Cuisine_of_Bulacan_06.jpg"
+  },
+  "sources": [
+    {
+      "title": "Lumpiang Shanghai (Filipino Pork Spring Rolls)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Lumpiang_Shanghai_(Filipino_Pork_Spring_Rolls)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Lumpiang Shanghai",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lumpiang_Shanghai",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "servings": "6–8",
+  "time": "1 hour",
+  "difficulty": "Medium"
+}

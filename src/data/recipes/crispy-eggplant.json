@@ -1,0 +1,43 @@
+{
+  "slug": "crispy-eggplant",
+  "name": "Crispy Eggplant",
+  "otherNames": [
+    "Pritong talong"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Vegetables",
+  "summary": "Eggplant slices coated in breadcrumbs and sesame seeds, then fried until golden and crunchy.",
+  "ingredients": [
+    "1 large eggplant",
+    "Salt and black pepper, to taste",
+    "1 cup breadcrumbs",
+    "50 g sesame seeds",
+    "2 eggs",
+    "Vegetable oil, for frying"
+  ],
+  "steps": [
+    "Cut the eggplant into slices about 1 cm thick. Sprinkle with salt and leave for 30 minutes to draw out some of the liquid.",
+    "Rinse off the salt and pat the slices dry.",
+    "Mix the breadcrumbs and sesame seeds on a plate. In a bowl, beat the eggs with a pinch of salt and pepper.",
+    "Heat the oil in a large pan.",
+    "Dip each slice in the egg, then in the crumbs. Fry for 2 to 3 minutes per side until golden brown.",
+    "Drain on paper towels and serve hot."
+  ],
+  "image": null,
+  "sources": [
+    {
+      "title": "Crispy Eggplant",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53072",
+      "use": "ingredients",
+      "changes": "Ingredients tidied. Steps written for this site."
+    },
+    {
+      "title": "Crispy Eggplant",
+      "site": "yummyfood.ph",
+      "url": "https://yummyfood.ph/recipe/crispiest-fried-eggplant/",
+      "use": "ingredients"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "eggplant-adobo",
+  "name": "Eggplant Adobo",
+  "otherNames": [
+    "Adobong talong"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Vegetables",
+  "summary": "Adobo made with eggplant: browned until silky, then simmered in vinegar, soy sauce, garlic and bay leaf. This version is cooked with a little ground pork and topped with crisp garlic.",
+  "ingredients": [
+    "1 lb small eggplants, cut into thick pieces",
+    "2 tablespoons sugar",
+    "1 teaspoon salt",
+    "1 teaspoon black pepper",
+    "3 tablespoons olive oil",
+    "8 cloves garlic, thinly sliced",
+    "4 oz ground pork",
+    "1½ cups water",
+    "3 tablespoons rice vinegar",
+    "2 tablespoons soy sauce",
+    "2 bay leaves"
+  ],
+  "steps": [
+    "Toss the eggplant with half of the sugar, half of the salt and half of the pepper. Rest for at least 20 minutes, then pat dry.",
+    "Heat the oil in a heavy pot and fry half of the garlic until golden and crisp, about 5 minutes. Lift it out and set aside.",
+    "Brown the pork in the same pot with the rest of the salt, about 5 minutes. Set it aside and leave the fat behind.",
+    "Brown the eggplant in batches, about 3 minutes per side, adding oil if needed.",
+    "Add the water to the pot and scrape up the browned bits. Stir in the vinegar, soy sauce, bay leaves and the remaining garlic, pepper and sugar.",
+    "Bring to a simmer and return the pork and eggplant. Partly cover and cook on medium-low heat for 20 to 25 minutes, until the eggplant is very soft and the sauce is reduced by half.",
+    "Taste and adjust the seasoning. Top with the crisp garlic and serve with rice."
+  ],
+  "image": {
+    "src": "/recipes/eggplant-adobo.jpg",
+    "alt": "Adobong talong on a white plate",
+    "credit": "Obsidian Soul",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adobong_talong_or_Eggplant_adobo_(Philippines).jpg"
+  },
+  "sources": [
+    {
+      "title": "Eggplant Adobo",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53073",
+      "use": "ingredients",
+      "changes": "Ingredients tidied. Steps written for this site."
+    },
+    {
+      "title": "Eggplant Adobo",
+      "site": "salu-salo.com",
+      "url": "https://salu-salo.com/eggplant-adobo/",
+      "use": "ingredients"
+    }
+  ],
+  "tips": [
+    "Contains ground pork. Leave it out for a meat-free version."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "tortang-talong",
+  "name": "Tortang Talong",
+  "otherNames": [
+    "Eggplant omelette"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Vegetables",
+  "summary": "An eggplant omelette made by pan-frying whole grilled eggplants dipped in egg. It is a popular breakfast and lunch. When stuffed with meat, seafood or vegetables it is called rellenong talong.",
+  "ingredients": [
+    "4 eggplants",
+    "2 eggs",
+    "1 teaspoon salt",
+    "4 teaspoons olive oil"
+  ],
+  "steps": [
+    "Grill the eggplants, turning them, until the skin is nearly black and the flesh is soft.",
+    "Let them cool, then peel off the skin and keep the stems on.",
+    "Beat the eggs with the salt in a wide, shallow dish.",
+    "Flatten each eggplant gently with a fork.",
+    "Dip the eggplants in the egg until well coated.",
+    "Heat the oil in a pan over medium heat and fry the eggplants for 3 to 4 minutes per side, until the egg is set and golden."
+  ],
+  "image": {
+    "src": "/recipes/tortang-talong.jpg",
+    "alt": "Tortang talong garnished with calamansi",
+    "credit": "whologwhy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EGGPLANT_TORTA.jpg"
+  },
+  "sources": [
+    {
+      "title": "Tortang Talong",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53075",
+      "use": "ingredients",
+      "changes": "Ingredients tidied. Steps written for this site."
+    },
+    {
+      "title": "Tortang Talong",
+      "site": "sainsburysmagazine.co.uk",
+      "url": "https://www.sainsburysmagazine.co.uk/recipes/mains/tortang-talong",
+      "use": "ingredients"
+    },
+    {
+      "title": "Tortang talong",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tortang_talong",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ]
+}

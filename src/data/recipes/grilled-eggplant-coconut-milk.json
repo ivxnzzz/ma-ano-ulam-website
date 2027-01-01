@@ -1,0 +1,40 @@
+{
+  "slug": "grilled-eggplant-coconut-milk",
+  "name": "Grilled Eggplant with Coconut Milk",
+  "otherNames": [],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Vegetables",
+  "summary": "Eggplants grilled until smoky and soft, then peeled and dressed with seasoned coconut milk and green onions.",
+  "ingredients": [
+    "6 eggplants",
+    "1 can coconut milk",
+    "1 tablespoon lemon juice",
+    "1 teaspoon salt",
+    "Red pepper flakes, to taste",
+    "4 stalks green onion, sliced"
+  ],
+  "steps": [
+    "Prick the eggplants all over with a fork so they do not burst.",
+    "Grill them, turning often, until the skin is charred and the flesh is soft.",
+    "Cool the eggplants in a bowl of water, then peel them. Leave them whole or cut into bite-sized pieces, and put them in a shallow dish.",
+    "Mix the coconut milk, lemon juice, salt and red pepper flakes. Taste and adjust.",
+    "Pour the coconut milk over the eggplant, scatter the green onion on top, and mix gently."
+  ],
+  "image": null,
+  "sources": [
+    {
+      "title": "Grilled Eggplant with Coconut Milk",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53074",
+      "use": "ingredients",
+      "changes": "Ingredients tidied. Steps written for this site."
+    },
+    {
+      "title": "Grilled Eggplant with Coconut Milk",
+      "site": "simplybakings.com",
+      "url": "https://simplybakings.com/grilled-eggplant-with-coconut-milk/",
+      "use": "ingredients"
+    }
+  ]
+}

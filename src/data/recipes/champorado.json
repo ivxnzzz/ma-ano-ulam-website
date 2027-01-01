@@ -1,0 +1,58 @@
+{
+  "slug": "champorado",
+  "name": "Champorado",
+  "otherNames": [
+    "Tsampurado",
+    "Chocolate rice porridge"
+  ],
+  "cuisine": "Filipino",
+  "category": "Breakfast",
+  "main": "Sweet",
+  "summary": "Champorado or tsampurado is a sweet chocolate rice porridge in Filipino cuisine.",
+  "ingredients": [
+    "½ kg glutinous rice",
+    "Water (about 4–6 times the rice volume)",
+    "½ kg white granulated sugar",
+    "2 spoons cocoa powder",
+    "1 can (12 oz) evaporated milk"
+  ],
+  "steps": [
+    "Wash the rice twice.",
+    "Combine the rice and water in a pot. Place the pot over medium heat, cover, and bring to a boil.",
+    "Uncover the pot and stir in the sugar and cocoa powder until well mixed.",
+    "Simmer over low heat, stirring regularly, until the rice is cooked and the porridge is thickened as desired.",
+    "Stir in the evaporated milk and serve."
+  ],
+  "image": {
+    "src": "/recipes/champorado.jpg",
+    "alt": "Champorado with a swirl of milk in a patterned bowl",
+    "credit": "Josh James from Imus, Philippines",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champorado.jpg"
+  },
+  "sources": [
+    {
+      "title": "Champorado (Chocolate Rice Porridge)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Champorado_(Chocolate_Rice_Porridge)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Champorado",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Champorado",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Medium",
+  "tips": [
+    "Sometimes champorado tastes good when eaten with salted fish."
+  ]
+}

@@ -1,0 +1,38 @@
+{{Recipe summary
+| Category = Pork recipes
+| Difficulty = 2
+| Image = [[Image:Bicol Express.jpg|300px]]
+}}
+{{recipe}} | [[Cookbook:Cuisine of the Philippines|Cuisine of the Philippines]]
+
+'''Bicol express''' is a Filipino pork dish with coconut milk and chili peppers. Popularized in Malate, Manila, the dish took its name from a passenger train from Bicol Region going to Manila and vice versa. Bicol Region is famous for cooking dishes using coconut milk and chili peppers.
+
+==Ingredients==
+*1 spoon [[Cookbook:oil|cooking oil]]
+*1 [[Cookbook:onion|onion]], [[Cookbook:Chopping|chopped]]
+*1 head [[Cookbook:garlic|garlic]], [[Cookbook:Mince|minced]]
+*1 [[Cookbook:Kilogram|kg]] [[Cookbook:pork|pork belly]]
+*½ kg [[Cookbook:bagoong alamang|bagoong alamang (shrimp paste)]]
+*15 pieces [[Cookbook:chiles|siling labuyo]] (bird's eye chili)
+*2 spoons [[Cookbook:Sugar|sugar]]
+*1 [[Cookbook:teaspoon|teaspoon]] [[Cookbook:black pepper|black pepper]]
+*[[Cookbook:MSG|Monosodium glutamate]] (optional)
+*1 can (400 [[Cookbook:Milliliter|ml]]) [[Cookbook:Coconut Milk|coconut milk]]
+
+==Preparation==
+#Heat a [[Cookbook:Frying Pan|frying pan]] over medium heat, then add the cooking oil.
+#When the oil is hot, add the onion and garlic. [[Cookbook:Sautéing|Sauté]] until fragrant and aromatic.
+#Add the shrimp paste, siling labuyo and the pork belly. [[Cookbook:Stir-frying|Stir fry]] the mixture until the pork is browned on all sides.
+#Add the sugar, pepper, and monosodium glutamate if using.
+#Stir in the coconut milk, and [[Cookbook:Simmering|simmer]] until the meat is cooked through.
+# 
+[[Category:Recipes using pork]]
+[[Category:Filipino recipes]] Serve with cooked [[Cookbook: Steamed Rice|rice]]. 
+
+[[Category:Recipes using bagoong alamang]] 
+[[Category:Recipes using labuyo chile]]
+[[Category:Recipes using onion]]
+[[Category:Recipes using garlic]]
+[[Category:Recipes using pepper]]
+[[Category:Recipes using coconut milk]]
+[[Category:Recipes using sugar]]

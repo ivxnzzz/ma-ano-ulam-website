@@ -1,0 +1,60 @@
+{
+  "slug": "nilagang-baka",
+  "name": "Nilagang Baka",
+  "otherNames": [
+    "Nilaga",
+    "Boiled beef soup"
+  ],
+  "cuisine": "Filipino",
+  "category": "Soup",
+  "main": "Beef",
+  "summary": "Nilaga (also written as nilagà) is a traditional meat stew or soup from the Philippines, made with boiled beef (nilagang baka) or pork (nilagang baboy) mixed with various vegetables such as sweet corn, potatoes, kale, string beans, cabbage and bok choy.",
+  "ingredients": [
+    "2½ kg beef ribs",
+    "½ teaspoon black peppercorns",
+    "1 onion, quartered",
+    "1 potato, quartered",
+    "1 cabbage, quartered",
+    "2 pieces of Chinese cabbage",
+    "1 corn cob, quarter-sliced",
+    "½ teaspoon salt",
+    "2 onion chives",
+    "2 pieces of saba"
+  ],
+  "steps": [
+    "Boil beef, peppercorns, onion, salt, corn, and potato until tender.",
+    "Slice onion chives into 3-inch strips. Add to the boiling beef.",
+    "Slice saba into half. Add to the boiling beef.",
+    "Serve in one large bowl or individual serving bowls.",
+    "Serve with rice on the side."
+  ],
+  "image": {
+    "src": "/recipes/nilagang-baka.jpg",
+    "alt": "Nilagang baka with cabbage, beans and potato",
+    "credit": "Ramon FVelasquez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulacan,Batangasjf8355_22.JPG"
+  },
+  "sources": [
+    {
+      "title": "Nilagang Baka (Boiled Beef and Vegetables in Broth)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Nilagang_Baka_(Boiled_Beef_and_Vegetables_in_Broth)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Nilaga",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nilaga",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ],
+  "difficulty": "Easy"
+}

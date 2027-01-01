@@ -1,0 +1,64 @@
+{
+  "slug": "bistek",
+  "name": "Bistek",
+  "otherNames": [
+    "Bistek Tagalog",
+    "Karne frita"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Beef",
+  "summary": "Bistek (from Spanish: bistec, \"beefsteak\"), also known as bistek tagalog or karne frita, is a Filipino dish consisting of thinly sliced beefsteak braised in soy sauce, calamansi juice, garlic, ground black pepper, and onions cut into rings.",
+  "ingredients": [
+    "1 lb beef, thinly sliced",
+    "5 tablespoons soy sauce",
+    "1 lemon (or calamansi), juiced",
+    "Black pepper, to taste",
+    "4 tablespoons olive oil",
+    "3 onions, sliced into rings",
+    "3 cloves garlic, crushed",
+    "1 cup water",
+    "1 pinch of salt"
+  ],
+  "steps": [
+    "Marinate the beef in the soy sauce, lemon juice and black pepper for at least 1 hour, or overnight.",
+    "Heat the oil in a pan and fry half of the onion rings until just soft. Set them aside.",
+    "Drain the beef and save the marinade. Fry the beef in the same pan for about 1 minute per side, then set it aside.",
+    "Cook the garlic and the rest of the onions until soft, adding more oil if needed.",
+    "Pour in the saved marinade and the water. Bring to a boil.",
+    "Return the beef, cover, and simmer until tender. Add water if the pan gets dry.",
+    "Season with salt and pepper, top with the fried onion rings, and serve."
+  ],
+  "image": {
+    "src": "/recipes/bistek.jpg",
+    "alt": "Bistek Tagalog topped with onion rings",
+    "credit": "Joy D. Ganaden",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bistek_Tagalog_DSCF3899.jpg"
+  },
+  "sources": [
+    {
+      "title": "Bistek",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53069",
+      "use": "ingredients",
+      "changes": "Ingredients tidied; \"3 parts onion\" written as 3 onions. Steps written for this site."
+    },
+    {
+      "title": "Bistek",
+      "site": "panlasangpinoy.com",
+      "url": "https://panlasangpinoy.com/bistek-tagalog-beefsteak-recipe/",
+      "use": "ingredients"
+    },
+    {
+      "title": "Bistek",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bistek",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ]
+}

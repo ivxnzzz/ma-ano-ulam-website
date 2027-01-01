@@ -1,0 +1,60 @@
+{
+  "slug": "lechon-paksiw",
+  "name": "Lechon Paksiw",
+  "otherNames": [
+    "Paksiw na lechon"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Pork",
+  "summary": "The classic second life of leftover lechon, simmered with vinegar, soy sauce and liver sauce. Paksiw is a Filipino style of cooking whose name means \"to cook and simmer in vinegar\".",
+  "ingredients": [
+    "1–3 lbs roast pork leftovers",
+    "6–12 cups water",
+    "½ cup cane vinegar",
+    "⅓ cup soy sauce",
+    "1–2 cups liver sauce",
+    "1 head of garlic, cloves crushed",
+    "1–2 tbsp coarse black pepper",
+    "1–2 tbsp brown sugar",
+    "1 banana blossom",
+    "½ cup corn starch (mixed with ½ cup water)",
+    "1 bay leaf"
+  ],
+  "steps": [
+    "In a large pot, heat 12 cups of water to a brisk boil on high heat.",
+    "Reduce heat to low.",
+    "Add in roast pork leftovers, and all dry ingredients (garlic, black pepper, brown sugar, banana blossom, bay leaf), allow to sit for 30 minutes.",
+    "Once all pieces of the leftover pork is tender (almost falling off the bone), add in vinegar, liver sauce and soy sauce. Let sit for 15 minutes.",
+    "Add in diluted cornstarch to thicken sauce."
+  ],
+  "image": {
+    "src": "/recipes/lechon-paksiw.jpg",
+    "alt": "Visayan lechon paksiw in a glass dish",
+    "credit": "Obsidian Soul",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visayan_Lechon_Paksiw_(Northern_Mindanao)_01.jpg"
+  },
+  "sources": [
+    {
+      "title": "Lechon Paksiw (Pork Roast Leftovers in Sweet and Sour Sauce)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Lechon_Paksiw_(Pork_Roast_Leftovers_in_Sweet_and_Sour_Sauce)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Paksiw",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paksiw",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "difficulty": "Easy"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "paksiw-na-bangus",
+  "name": "Paksiw na Bangus",
+  "otherNames": [
+    "Milkfish stewed in vinegar"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Seafood",
+  "summary": "Milkfish simmered in vinegar with garlic, chilies and vegetables. Paksiw is a Filipino style of cooking whose name means \"to cook and simmer in vinegar\".",
+  "ingredients": [
+    "1 kg whole milkfish",
+    "1 medium carrot, sliced",
+    "1 medium bitter melon (ampalaya), sliced",
+    "2 heads garlic, slightly pressed",
+    "3 large green chiles, halved",
+    "1 tbsp salt",
+    "1 tsp peppercorns",
+    "180 ml (¾ cup) vinegar",
+    "½ cup water"
+  ],
+  "steps": [
+    "Clean the milkfish by removing the scales, gallbladder, and gills. Do not remove the intestines and liver. Using scissors or a knife, remove the fins and tails. Rinse and cut diagonally into 5 pieces, then pat dry.",
+    "Combine the carrots, bitter melon, garlic, and chilies in a heavy pot.",
+    "Arrange the sliced milkfish on top of the veggies. Sprinkle with salt and peppercorns.",
+    "Pour vinegar and water into the pot, cover, and boil for 5–8 minutes.",
+    "Reduce the heat, and simmer gently for another 8–10 minutes.",
+    "Remove from heat and serve with garlic or fried rice. Enjoy!"
+  ],
+  "image": {
+    "src": "/recipes/paksiw-na-bangus.jpg",
+    "alt": "A slice of milkfish in clear vinegar broth",
+    "credit": "Judgefloro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JfMalhacan9018MeycauayanCityfvf_06.JPG"
+  },
+  "sources": [
+    {
+      "title": "Paksiw na Bangus (Milkfish Stewed in Vinegar)",
+      "site": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Paksiw_na_Bangus_(Milkfish_Stewed_in_Vinegar)",
+      "use": "recipe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Reformatted."
+    },
+    {
+      "title": "Paksiw",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paksiw",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened and reworded."
+    }
+  ],
+  "servings": "6–8",
+  "time": "45 minutes",
+  "difficulty": "Medium"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "beef-caldereta",
+  "name": "Beef Caldereta",
+  "otherNames": [
+    "Kalderetang baka",
+    "Kaldereta"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Beef",
+  "summary": "Kaldereta or caldereta is a meat stew from the Philippines. Variations of the dish use beef, chicken, pork, or goat. The meat is usually stewed with vegetables and liver paste and spiced with red chillies. The vegetables may include tomatoes, potatoes, olives, bell peppers, and hot peppers.",
+  "ingredients": [
+    "2 kg beef, cut into cubes",
+    "3 tablespoons olive oil",
+    "1 onion, chopped",
+    "5 cloves garlic, chopped",
+    "1 tablespoon soy sauce",
+    "8 ounces tomato puree",
+    "2 cups water",
+    "1 beef stock cube",
+    "1 potato, cut into chunks",
+    "1 carrot, cut into chunks",
+    "5 pieces chili pepper, chopped",
+    "3 tablespoons peanut butter",
+    "Liver spread, to taste",
+    "1 green bell pepper, sliced",
+    "1 red bell pepper, sliced",
+    "Salt and black pepper, to taste"
+  ],
+  "steps": [
+    "Heat the oil in a pot and cook the onion and garlic until the onion is soft.",
+    "Add the beef and cook until lightly browned all over.",
+    "Stir in the soy sauce, tomato puree and water. Bring to a boil.",
+    "Add the stock cube and cover. Cook for about 30 minutes in a pressure cooker, or simmer in a regular pot until the beef is tender.",
+    "While the beef cooks, pan-fry the potato and carrot until browned. Set aside.",
+    "Stir the chili, liver spread and peanut butter into the beef.",
+    "Add the bell peppers, potato and carrot. Cover and cook for 5 to 7 minutes more.",
+    "Season with salt and black pepper, then serve."
+  ],
+  "image": {
+    "src": "/recipes/beef-caldereta.jpg",
+    "alt": "Kaldereta in a glass serving bowl",
+    "credit": "dbgg1979",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_cooked_Kaldereta.jpg"
+  },
+  "sources": [
+    {
+      "title": "Beef Caldereta",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53070",
+      "use": "ingredients",
+      "changes": "Ingredients tidied, liver spread added because the method uses it. Steps written for this site."
+    },
+    {
+      "title": "Beef Caldereta",
+      "site": "kawalingpinoy.com",
+      "url": "https://www.kawalingpinoy.com/beef-caldereta/",
+      "use": "ingredients"
+    },
+    {
+      "title": "Kaldereta",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kaldereta",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ]
+}

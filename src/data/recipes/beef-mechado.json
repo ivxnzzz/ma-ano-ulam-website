@@ -1,0 +1,66 @@
+{
+  "slug": "beef-mechado",
+  "name": "Beef Mechado",
+  "otherNames": [
+    "Mechado"
+  ],
+  "cuisine": "Filipino",
+  "category": "Ulam",
+  "main": "Beef",
+  "summary": "Mechado is a Filipino beef roulade or stew dish braised in soy sauce and calamansi, with a tomato-based sauce. Traditionally, mechado was made by inserting strips of pork fatback (Spanish mecha, Filipino mitsa, \"wick\") into a cut of beef to lard it, giving the dish its name and tenderizing the meat.",
+  "ingredients": [
+    "2 lb beef, cut into cubes",
+    "¼ cup soy sauce",
+    "1 slice lemon",
+    "½ teaspoon black pepper",
+    "3 tablespoons olive oil",
+    "1 onion, sliced",
+    "3 cloves garlic, crushed",
+    "8 ounces tomato puree",
+    "1 cup water",
+    "2 bay leaves",
+    "1 large potato, cut into chunks",
+    "Salt, to taste"
+  ],
+  "steps": [
+    "Mix the beef with the soy sauce, black pepper and a squeeze of the lemon. Leave it for about 30 minutes, then drain and save the marinade.",
+    "Heat the oil in a pot and brown the beef on all sides. Set it aside.",
+    "Cook the onion and garlic in the same pot until soft.",
+    "Return the beef with the saved marinade, tomato puree, water and bay leaves. Bring to a boil.",
+    "Cover and simmer on low heat until the beef is tender, 1 to 2 hours. Add a little water if it gets dry.",
+    "Add the potato and cook until it is soft and the sauce has thickened.",
+    "Season with salt and serve with rice."
+  ],
+  "image": {
+    "src": "/recipes/beef-mechado.jpg",
+    "alt": "Beef mechado with potato and carrot",
+    "credit": "BrokenSphere",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooked_mechado.JPG"
+  },
+  "sources": [
+    {
+      "title": "Beef Mechado",
+      "site": "TheMealDB",
+      "url": "https://www.themealdb.com/meal/53068",
+      "use": "ingredients",
+      "changes": "Ingredients tidied. Steps written for this site, because the ones on TheMealDB are for a beef kebab."
+    },
+    {
+      "title": "Beef Mechado",
+      "site": "panlasangpinoy.com",
+      "url": "https://panlasangpinoy.com/filipino-pinoy-food-tomato-sauce-beef-mechado-recipe/",
+      "use": "ingredients"
+    },
+    {
+      "title": "Mechado",
+      "site": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mechado",
+      "use": "background",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Shortened."
+    }
+  ]
+}
